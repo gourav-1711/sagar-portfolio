@@ -101,7 +101,7 @@ export default function Banner() {
                     <Image
                       data-aos="zoom-in-up"
                       data-aos-duration="1500"
-                      src="/img/IMG_4725.jpg" // ✅ Extension add kiya
+                      src="/img/sagar.jpg"
                       height={1000}
                       width={1000}
                       className=" w-[80%] md:w-[75%] lg:w-[70%] object-cover rounded-full group-hover:shadow-xl shadow-2xl    "
